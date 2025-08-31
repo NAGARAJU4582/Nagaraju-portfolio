@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nagaraju Kattuboina — Portfolio</title>
+  <meta name="description" content="Portfolio — Nagaraju Kattuboina (B.Tech, AI & DS). ML, CV, NLP, Software Dev." />
+  <style>
+    :root{
+      --accent:#0d6efd;
+      --accent-2:#6610f2;
+      --bg:#f5f7fb;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --text:#0f1724;
+      --radius:12px;
+      --maxw:1100px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body{margin:0;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+    .wrap{max-width:var(--maxw);margin:24px auto;padding:16px}
+
+    /* HERO / BANNER */
+    .hero {
+      position:relative;
+      border-radius:14px;
+      overflow:hidden;
+      min-height:180px;
+      display:grid;
+      grid-template-columns: 1fr 260px;
+      gap:18px;
+      align-items:center;
+      background: linear-gradient(90deg,var(--accent),var(--accent-2));
+      color: #fff;
+      padding:20px;
+      box-shadow: 0 10px 28px rgba(11,108,240,0.10);
+    }
+    .hero::before{
+      content:"";
+      position:absolute;left:0;top:0;right:0;bottom:0;
+      background: linear-gradient(rgba(0,0,0,0.18), rgba(0,0,0,0.08));
+      pointer-events:none;
+    }
+
+    .hero-content{z-index:1}
+    .hero h1{margin:0;font-size:28px;text-shadow:0 2px 8px rgba(0,0,0,0.35)}
+    .hero p{margin:8px 0 0;color:rgba(255,255,255,0.95);text-shadow:0 1px 6px rgba(0,0,0,0.25)}
+
+    .cta{z-index:1;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+    .btn{background:white;color:var(--accent);padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700;display:inline-block}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.18);color:white}
+
+    .grid{display:grid;grid-template-columns: 1.6fr 1fr;gap:20px;margin-top:20px;align-items:start}
+    main{min-width:0}
+    aside{min-width:0}
+
+    section.card{background:var(--card);border-radius:10px;padding:16px;margin-bottom:14px;box-shadow:0 6px 18px rgba(16,24,40,0.04)}
+    section.card h2{margin:0 0 12px;font-size:18px;color:var(--accent)}
+    .muted{color:var(--muted);font-size:14px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .tag{background:#eef6ff;color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:600;font-size:13px}
+    .project{padding:12px;border-radius:8px;background:#fbfdff;border-left:4px solid rgba(13,110,253,0.12);margin-bottom:10px}
+    .project h3{margin:0;font-size:15px}
+    .project p{margin:6px 0 0;color:var(--muted);font-size:14px}
+    ul.clean{padding-left:18px;margin:8px 0;color:var(--muted)}
+    ul.clean li{margin:8px 0}
+    .contact-list{list-style:none;padding:0;margin:8px 0}
+    .contact-list li{margin:8px 0;color:var(--muted)}
+
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- HERO / BANNER -->
+    <header class="hero" role="banner" aria-label="Profile header">
+      <div class="hero-content">
+        <h1>Nagaraju Kattuboina</h1>
+        <p class="muted">B.Tech (CSE - AI & DS) — Graduate. Machine Learning / Computer Vision / NLP practitioner. Comfortable with rotational shifts and high-volume accuracy work.</p>
+        <div style="margin-top:10px;color:rgba(255,255,255,0.9)">
+          <strong>Email:</strong> <a href="mailto:rajuk45826@gmail.com" style="color:#fff;text-decoration:underline">rajuk45826@gmail.com</a> &nbsp; • &nbsp;
+          <strong>Phone:</strong> +91-7981392303
+        </div>
+      </div>
+
+      <nav class="cta" aria-label="primary actions">
+        <a class="btn" href="resume.pdf" download>⬇ Download Resume</a>
+        <a class="btn ghost" href="https://github.com/NAGARAJU4582" target="_blank" rel="noopener">View GitHub</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/nagarajuk4582" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </header>
+
+    <!-- GRID: main (left) + aside (right) -->
+    <div class="grid">
+      <main>
+        <!-- EDUCATION -->
+        <section class="card" id="education" aria-labelledby="edu-title">
+          <h2 id="edu-title">Education</h2>
+          <p style="margin:0"><strong>Kakinada Institute of Engineering and Technology</strong></p>
+          <p class="muted" style="margin:6px 0 0">Bachelor of Technology — Computer Science & Engineering (AI & DS), Graduated April 2025</p>
+          <p class="muted" style="margin:6px 0 0"><strong>CGPA:</strong> 7.8 / 10</p>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="card" id="about" aria-labelledby="about-title">
+          <h2 id="about-title">About</h2>
+          <p class="muted">I build production-aware ML systems: data collection → preprocessing → training → lightweight deployment. My projects cover real-time computer vision (YOLO/OpenCV) and NLP pipelines. I also have operations experience and can handle high-volume visual-audit workflows with attention to quality and productivity.</p>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="card" id="projects" aria-labelledby="projects-title">
+          <h2 id="projects-title">Projects</h2>
+
+          <div class="project" aria-labelledby="proj1">
+            <h3 id="proj1">Fatigue Detection System — Python, OpenCV, YOLOv5</h3>
+            <p>Real-time driver drowsiness detection using eye-aspect ratio and blink/yawn detection; YOLOv5 for robust feature detection and CPU-friendly optimizations.</p>
+          </div>
+
+          <div class="project" aria-labelledby="proj2">
+            <h3 id="proj2">YOLO Real-Time Object Detection — Python, OpenCV, Flask</h3>
+            <p>Multi-class detection with transfer learning and Flask edge-service for live-streamed inference with bounding-box visualization.</p>
+          </div>
+
+          <div class="project" aria-labelledby="proj3">
+            <h3 id="proj3">Sentiment Analysis — Python, scikit-learn, LSTM</h3>
+            <p>Text preprocessing (lemmatization, TF-IDF), model benchmarking (LR, SVM, LSTM), and a Streamlit demo for live inference.</p>
+          </div>
+        </section>
+
+        <!-- INTERNSHIPS -->
+        <section class="card" id="internships" aria-labelledby="intern-title">
+          <h2 id="intern-title">Internships</h2>
+          <ul class="clean">
+            <li><strong>Python Programming Intern — Edyst</strong> (Nov 2024 – Mar 2025): automation scripts, documentation, peer sessions.</li>
+            <li><strong>Machine Learning with Python — IIIT Hyderabad</strong> (Sep 2022 – Jun 2023): end-to-end pipelines, feature engineering, CV models.</li>
+            <li><strong>Google Data Analytics — Coursera</strong> (Jul 2024 – Sep 2024): SQL, dashboards, capstone analysis.</li>
+          </ul>
+        </section>
+
+        <!-- LEADERSHIP -->
+        <section class="card" id="leadership" aria-labelledby="lead-title">
+          <h2 id="lead-title">Leadership & Experience</h2>
+          <ul class="clean">
+            <li><strong>Team Lead — Academic Projects (2023–2024)</strong>: led 5-member team; delegated tasks; ensured high-quality on-time delivery.</li>
+            <li><strong>Operations Coordinator — Campus Events (2022–2023)</strong>: logistics, registrations, volunteer coordination (10+).</li>
+            <li><strong>Class Representative (2021–2022)</strong>: liaised with faculty, resolved academic issues for 60+ students.</li>
+          </ul>
+        </section>
+      </main>
+
+      <aside>
+        <!-- SKILLS -->
+        <section class="card" id="skills" aria-labelledby="skills-title">
+          <h2 id="skills-title">Technical Skills</h2>
+
+          <div style="margin-top:8px">
+            <strong>Languages & Frameworks</strong>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">C/C++</span><span class="tag">Java</span><span class="tag">SQL</span><span class="tag">React</span>
+            </div>
+          </div>
+
+          <div style="margin-top:10px">
+            <strong>ML & CV</strong>
+            <div class="tags">
+              <span class="tag">OpenCV</span><span class="tag">YOLOv5</span><span class="tag">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">scikit-learn</span>
+            </div>
+          </div>
+
+          <div style="margin-top:10px">
+            <strong>Data & Tools</strong>
+            <div class="tags">
+              <span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">TF-IDF</span><span class="tag">Jupyter</span>
+            </div>
+          </div>
+
+          <div style="margin-top:10px">
+            <strong>Ops & Soft Skills</strong>
+            <div class="tags">
+              <span class="tag">Video Auditing</span><span class="tag">Attention to Detail</span><span class="tag">Shift-ready</span><span class="tag">Teamwork</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+        <section class="card" id="certs" aria-labelledby="cert-title">
+          <h2 id="cert-title">Certifications</h2>
+          <ul class="contact-list">
+            <li>Google Data Analytics — Coursera (Sep 2024)</li>
+            <li>Cloud Computing — NPTEL (Oct 2023)</li>
+            <li>Python for Data Science — NPTEL (Dec 2022)</li>
+            <li>Cisco Networking Academy — Cisco (Dec 2022)</li>
+          </ul>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="card" id="contact" aria-labelledby="contact-title">
+          <h2 id="contact-title">Contact</h2>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:rajuk45826@gmail.com">rajuk45826@gmail.com</a></li>
+            <li><strong>Phone:</strong> +91-7981392303</li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/nagarajuk4582" target="_blank" rel="noopener">linkedin.com/in/nagarajuk4582</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/NAGARAJU4582" target="_blank" rel="noopener">github.com/NAGARAJU4582</a></li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <footer>© 2025 Nagaraju Kattuboina — Portfolio</footer>
+  </div>
+</body>
+</html>
